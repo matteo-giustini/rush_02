@@ -52,6 +52,7 @@ int	count_lines_in_string(char *s)
 	return (n);
 }
 
+
 // leggi file e fai stringa
 
 char	*append_bytes(char *dst, int *dst_len, char *src, int n)
